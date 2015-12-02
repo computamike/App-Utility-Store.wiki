@@ -1,0 +1,1 @@
+The testing strategy for App-Utility-Store has mainly focused around NUnit framework testing.  An advantage of using the [[Entity Framework]] approach is that is potentially possible to create in-memory databases, and perform integration tests against this mocked in-memory database. 
