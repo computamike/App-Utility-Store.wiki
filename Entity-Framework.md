@@ -1,0 +1,2 @@
+App-Utility-Store was initially developed using [Entity Framework](https://msdn.microsoft.com/en-gb/data/ef.aspx).  Initially this was because developing a model first assisted in thinking about the relationships between the objects in the system.  It also allowed simplified much of the CRUD work required to save and write entities.  Visual Studio was able to scaffold out controllers and views for the simple models (for example : the Products list and product details views were initially created using the scaffold technology from Microsoft).
+
